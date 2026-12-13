@@ -1,0 +1,6 @@
+{
+  "name": "HALDEN — Timeless Furniture",
+  "description": "Architectural Danish furniture made for considered living. Crafted in Copenhagen from solid oak, ash, walnut, and natural wool bouclé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

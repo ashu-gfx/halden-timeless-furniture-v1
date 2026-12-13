@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --color-halden-chalk: #F3EFE7;
+  --color-halden-sand: #E8E2D5;
+  --color-halden-red: #D6000A;
+  --color-halden-red-deep: #B80008;
+  --color-halden-ink: #141210;
+  --color-halden-muted: #6E6860;
+  --color-halden-rule: #D7D0C4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F3EFE7;
+    color: #141210;
+    font-family: var(--font-serif);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F3EFE7;
+  }
+}
+
+.font-condensed {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
